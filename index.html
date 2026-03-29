@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simple Habit 隱私權政策</title>
+    <meta
+      name="description"
+      content="Simple Habit 隱私權政策，說明資料蒐集、使用方式與聯絡資訊。"
+    >
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f4efe7;
+        --ink: #172033;
+        --muted: #5e677a;
+        --line: rgba(23, 32, 51, 0.12);
+        --card: rgba(255, 255, 255, 0.82);
+        --accent: #256f63;
+        --accent-soft: rgba(37, 111, 99, 0.12);
+        --shadow: 0 24px 80px rgba(27, 38, 59, 0.14);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        min-height: 100%;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "SF Pro Text", "PingFang TC", "Noto Sans TC", sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at top left, rgba(37, 111, 99, 0.16), transparent 26%),
+          radial-gradient(circle at bottom right, rgba(201, 142, 93, 0.18), transparent 24%),
+          linear-gradient(180deg, #f8f4ee 0%, var(--bg) 100%);
+      }
+
+      .shell {
+        width: min(920px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 56px 0 72px;
+      }
+
+      .card {
+        background: var(--card);
+        backdrop-filter: blur(18px);
+        border: 1px solid rgba(255, 255, 255, 0.72);
+        border-radius: 28px;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+      }
+
+      .hero {
+        padding: 44px 32px 28px;
+        background:
+          linear-gradient(135deg, rgba(37, 111, 99, 0.12), rgba(255, 255, 255, 0.08)),
+          linear-gradient(180deg, rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.3));
+        border-bottom: 1px solid var(--line);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        margin: 0 0 14px;
+        padding: 7px 12px;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: var(--accent);
+        background: var(--accent-soft);
+        border-radius: 999px;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0 0 10px;
+        font-size: clamp(32px, 5vw, 52px);
+        line-height: 1.05;
+      }
+
+      .subtitle {
+        margin: 0;
+        max-width: 640px;
+        font-size: 17px;
+        line-height: 1.75;
+        color: var(--muted);
+      }
+
+      .meta {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        padding: 24px 32px 0;
+      }
+
+      .meta-item {
+        padding: 18px 20px;
+        border-radius: 20px;
+        background: rgba(255, 255, 255, 0.62);
+        border: 1px solid var(--line);
+      }
+
+      .meta-label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        text-transform: uppercase;
+      }
+
+      .meta-value {
+        font-size: 17px;
+        font-weight: 700;
+      }
+
+      .content {
+        padding: 12px 32px 36px;
+      }
+
+      section {
+        padding: 26px 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      section:last-child {
+        border-bottom: 0;
+      }
+
+      h2 {
+        margin: 0 0 12px;
+        font-size: 22px;
+      }
+
+      p,
+      li {
+        margin: 0;
+        font-size: 16px;
+        line-height: 1.85;
+        color: var(--muted);
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 22px;
+      }
+
+      li + li,
+      p + p,
+      p + ul,
+      ul + p {
+        margin-top: 12px;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .footer {
+        padding: 0 32px 36px;
+        font-size: 14px;
+        color: var(--muted);
+      }
+
+      @media (max-width: 720px) {
+        .shell {
+          width: min(100% - 20px, 920px);
+          padding: 20px 0 28px;
+        }
+
+        .hero,
+        .content,
+        .footer {
+          padding-left: 20px;
+          padding-right: 20px;
+        }
+
+        .meta {
+          grid-template-columns: 1fr;
+          padding-left: 20px;
+          padding-right: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <main class="card">
+        <header class="hero">
+          <p class="eyebrow">Privacy Policy</p>
+          <h1>隱私權政策</h1>
+          <p class="subtitle">
+            本隱私權政策適用於 <strong>Simple Habit</strong>，說明本應用程式如何處理資料，以及您可以如何聯絡開發者。
+          </p>
+        </header>
+
+        <div class="meta">
+          <div class="meta-item">
+            <span class="meta-label">Developer</span>
+            <div class="meta-value">Hung Hua Yu</div>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">Last Updated</span>
+            <div class="meta-value">2026-03-29</div>
+          </div>
+        </div>
+
+        <div class="content">
+          <section>
+            <h2>1. 蒐集哪些資料</h2>
+            <p>
+              Simple Habit 不要求您建立帳號，也不會將您的個人資料上傳到開發者管理的伺服器。
+            </p>
+            <p>
+              您在 app 中建立的習慣名稱、目標、單位、圖示、備註與打卡紀錄，會儲存在您的裝置中，以便 app 正常運作。
+            </p>
+          </section>
+
+          <section>
+            <h2>2. 資料如何使用</h2>
+            <p>本應用程式使用資料的目的僅限於提供以下功能：</p>
+            <ul>
+              <li>顯示您的習慣清單與每日進度</li>
+              <li>保存您的打卡紀錄與目標設定</li>
+              <li>在 iPhone、Widget 與 Apple Watch 顯示相關內容</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>3. 資料儲存與同步</h2>
+            <p>
+              資料主要儲存在您的裝置本機儲存空間中。若您使用 Widget 或 Apple Watch，app 可能透過 Apple 提供的系統機制，在您自己的裝置間共享必要資料，以支援顯示與同步功能。
+            </p>
+            <p>
+              開發者不會主動讀取、出售或提供您的資料給外部第三方。
+            </p>
+          </section>
+
+          <section>
+            <h2>4. 第三方服務與追蹤</h2>
+            <p>
+              目前 Simple Habit 不使用第三方廣告、分析或追蹤 SDK，也不會用於跨網站或跨 app 追蹤。
+            </p>
+          </section>
+
+          <section>
+            <h2>5. 兒童隱私</h2>
+            <p>
+              本應用程式未特別針對兒童蒐集個人資料。若您是家長或監護人，並對使用情況有疑問，請透過下方聯絡方式與開發者聯繫。
+            </p>
+          </section>
+
+          <section>
+            <h2>6. 隱私權政策更新</h2>
+            <p>
+              開發者可能因功能調整或法規需求更新本政策。若內容有重大變更，將於本頁面更新最新版本與日期。
+            </p>
+          </section>
+
+          <section>
+            <h2>7. 聯絡方式</h2>
+            <p>若您對本隱私權政策有任何疑問，請聯絡：</p>
+            <p>開發者：Hung Hua Yu</p>
+            <p>
+              電子郵件：
+              <a href="mailto:cat.cafe1982@icloud.com">cat.cafe1982@icloud.com</a>
+            </p>
+          </section>
+        </div>
+
+        <div class="footer">
+          本頁面可直接作為 GitHub Pages 的首頁使用。
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
